@@ -1,0 +1,687 @@
+[
+  {
+    "file": "public/images/hero.webp",
+    "source": "https://www.pexels.com/photo/28853362/",
+    "download": "https://images.pexels.com/photos/28853362/pexels-photo-28853362.jpeg?w=2120",
+    "author": "S3T Koncepts",
+    "subject": "Contemporary living room with cream sofas",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "placement": "hero",
+    "temporary": false
+  },
+  {
+    "file": "public/images/hero-mobile.webp",
+    "source": "https://www.pexels.com/photo/28853362/",
+    "download": "https://images.pexels.com/photos/28853362/pexels-photo-28853362.jpeg?w=1400",
+    "author": "S3T Koncepts",
+    "subject": "Contemporary living room with cream sofas, mobile crop",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      860,
+      1200
+    ],
+    "placement": "hero-mobile",
+    "temporary": false
+  },
+  {
+    "file": "public/images/materia.webp",
+    "source": "https://www.pexels.com/photo/10888428/",
+    "download": "https://images.pexels.com/photos/10888428/pexels-photo-10888428.jpeg?w=1600",
+    "author": "X IIY",
+    "subject": "Light-filled interior with arched windows and neutral textures",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1400,
+      1200
+    ],
+    "placement": "materia",
+    "temporary": false
+  },
+  {
+    "file": "public/images/look.webp",
+    "source": "https://www.pexels.com/photo/27459769/",
+    "download": "https://images.pexels.com/photos/27459769/pexels-photo-27459769.jpeg?w=2400",
+    "author": "Martin Lang",
+    "subject": "Grey sofa, round coffee table and adjustable floor lamp",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1200,
+      1800
+    ],
+    "placement": "look",
+    "temporary": false
+  },
+  {
+    "file": "public/images/studio.webp",
+    "source": "https://www.pexels.com/photo/5490165/",
+    "download": "https://images.pexels.com/photos/5490165/pexels-photo-5490165.jpeg?w=1600",
+    "author": "Rachel Claire",
+    "subject": "Unoccupied pottery workspace with handmade clayware",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1200,
+      1400
+    ],
+    "placement": "studio",
+    "temporary": false
+  },
+  {
+    "file": "public/images/journal-1.webp",
+    "source": "https://www.pexels.com/photo/8251758/",
+    "download": "https://images.pexels.com/photos/8251758/pexels-photo-8251758.jpeg?w=1400",
+    "author": "PNW Production",
+    "subject": "Clay vase and woven textile on natural wood",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "placement": "journal-1",
+    "temporary": false
+  },
+  {
+    "file": "public/images/journal-2.webp",
+    "source": "https://www.pexels.com/photo/13806238/",
+    "download": "https://images.pexels.com/photos/13806238/pexels-photo-13806238.jpeg?w=1400",
+    "author": "Nicholas Derio Palacios",
+    "subject": "A room corner illuminated by layered warm lamps",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "placement": "journal-2",
+    "temporary": false
+  },
+  {
+    "file": "public/images/journal-3.webp",
+    "source": "https://www.pexels.com/photo/19966784/",
+    "download": "https://images.pexels.com/photos/19966784/pexels-photo-19966784.jpeg?w=1400",
+    "author": "Alex Tyson",
+    "subject": "Spacious interior with natural timber and light",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1200,
+      800
+    ],
+    "placement": "journal-3",
+    "temporary": false
+  },
+  {
+    "file": "public/images/category-1.webp",
+    "source": "https://www.pexels.com/photo/26988002/",
+    "download": "https://images.pexels.com/photos/26988002/pexels-photo-26988002.jpeg?w=2400",
+    "author": "Wilcle Nunes",
+    "subject": "Neutral modular sofa and sculptural table lamp against natural wood",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "Modulo seating / category",
+    "temporary": true,
+    "note": "Crop of the contemporary interior; not a separate camera angle."
+  },
+  {
+    "file": "public/images/category-2.webp",
+    "source": "https://www.pexels.com/photo/11112732/",
+    "download": "https://images.pexels.com/photos/11112732/pexels-photo-11112732.jpeg?w=1200",
+    "author": "Ksenia Chernaya",
+    "subject": "Wooden dining chair with upholstered seat",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "Tables and chairs category",
+    "temporary": true
+  },
+  {
+    "file": "public/images/category-3.webp",
+    "source": "https://www.pexels.com/photo/15258325/",
+    "download": "https://images.pexels.com/photos/15258325/pexels-photo-15258325.jpeg?w=1200",
+    "author": "Andrea De Santis",
+    "subject": "Sculptural glass pendant light",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "category-3",
+    "temporary": false
+  },
+  {
+    "file": "public/images/category-4.webp",
+    "source": "https://www.pexels.com/photo/18278184/",
+    "download": "https://images.pexels.com/photos/18278184/pexels-photo-18278184.jpeg?w=1200",
+    "author": "Mathilde Langevin",
+    "subject": "Sculptural ceramic vessels",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "category-4",
+    "temporary": false
+  },
+  {
+    "file": "public/images/products/p01.webp",
+    "source": "https://www.pexels.com/photo/26988002/",
+    "download": "https://images.pexels.com/photos/26988002/pexels-photo-26988002.jpeg?w=2400",
+    "author": "Wilcle Nunes",
+    "subject": "Neutral modular sofa and sculptural table lamp against natural wood",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "Modulo seating / category",
+    "temporary": true,
+    "note": "Crop of the contemporary interior; not a separate camera angle."
+  },
+  {
+    "file": "public/images/products/p01-alt.webp",
+    "source": "https://www.pexels.com/photo/26988002/",
+    "download": "https://images.pexels.com/photos/26988002/pexels-photo-26988002.jpeg?w=2400",
+    "author": "Wilcle Nunes",
+    "subject": "Neutral modular sofa and sculptural table lamp against natural wood",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1000,
+      1250
+    ],
+    "placement": "Modulo seating / category",
+    "temporary": true,
+    "note": "Crop of the contemporary interior; not a separate camera angle."
+  },
+  {
+    "file": "public/images/products/p02.webp",
+    "source": "https://www.pexels.com/photo/25857376/",
+    "download": "https://images.pexels.com/photos/25857376/pexels-photo-25857376.jpeg?w=2400",
+    "author": "Pușcaș Adryan",
+    "subject": "Beige contemporary armchair in a neutral studio setting",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p02",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p02-alt.webp",
+    "source": "https://www.pexels.com/photo/25857376/",
+    "download": "https://images.pexels.com/photos/25857376/pexels-photo-25857376.jpeg?w=2400",
+    "author": "Pușcaș Adryan",
+    "subject": "Beige contemporary armchair in a neutral studio setting",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1000,
+      1250
+    ],
+    "placement": "p02",
+    "temporary": true,
+    "note": "Wider framing of primary source, not a different camera angle."
+  },
+  {
+    "file": "public/images/products/p03.webp",
+    "source": "https://www.pexels.com/photo/11273655/",
+    "download": "https://images.pexels.com/photos/11273655/pexels-photo-11273655.jpeg?w=1200",
+    "author": "Sasha Pshenkov",
+    "subject": "Soft white upholstered sofa detail",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p03",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p03-alt.webp",
+    "source": "https://www.pexels.com/photo/11273655/",
+    "download": "https://images.pexels.com/photos/11273655/pexels-photo-11273655.jpeg?w=1200",
+    "author": "Sasha Pshenkov",
+    "subject": "Soft white upholstered sofa detail",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1000,
+      1250
+    ],
+    "placement": "p03 gallery alternate",
+    "temporary": true,
+    "note": "Wider framing of the primary stock image; not a separate camera angle."
+  },
+  {
+    "file": "public/images/products/p04.webp",
+    "source": "https://www.pexels.com/photo/6707630/",
+    "download": "https://images.pexels.com/photos/6707630/pexels-photo-6707630.jpeg?w=1200",
+    "author": "Mikhail Nilov",
+    "subject": "Beige upholstered armchair and knitted throw",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p04",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p04-alt.webp",
+    "source": "https://www.pexels.com/photo/6707630/",
+    "download": "https://images.pexels.com/photos/6707630/pexels-photo-6707630.jpeg?w=1200",
+    "author": "Mikhail Nilov",
+    "subject": "Beige upholstered armchair and knitted throw",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1000,
+      1250
+    ],
+    "placement": "p04 gallery alternate",
+    "temporary": true,
+    "note": "Wider framing of the primary stock image; not a separate camera angle."
+  },
+  {
+    "file": "public/images/products/p05.webp",
+    "source": "https://www.pexels.com/photo/11433088/",
+    "download": "https://images.pexels.com/photos/11433088/pexels-photo-11433088.jpeg?w=1200",
+    "author": "Katrine Skrebele",
+    "subject": "Lounge chair in warm contemporary interior",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p05",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p05-alt.webp",
+    "source": "https://www.pexels.com/photo/11433088/",
+    "download": "https://images.pexels.com/photos/11433088/pexels-photo-11433088.jpeg?w=1200",
+    "author": "Katrine Skrebele",
+    "subject": "Lounge chair in warm contemporary interior",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1000,
+      1250
+    ],
+    "placement": "p05 gallery alternate",
+    "temporary": true,
+    "note": "Wider framing of the primary stock image; not a separate camera angle."
+  },
+  {
+    "file": "public/images/products/p06.webp",
+    "source": "https://www.pexels.com/photo/6265938/",
+    "download": "https://images.pexels.com/photos/6265938/pexels-photo-6265938.jpeg?w=1200",
+    "author": "Max Vakhtbovych",
+    "subject": "Upholstered pouf beside dressing table",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p06",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p06-alt.webp",
+    "source": "https://www.pexels.com/photo/6265938/",
+    "download": "https://images.pexels.com/photos/6265938/pexels-photo-6265938.jpeg?w=1200",
+    "author": "Max Vakhtbovych",
+    "subject": "Upholstered pouf beside dressing table",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1000,
+      1250
+    ],
+    "placement": "p06 gallery alternate",
+    "temporary": true,
+    "note": "Wider framing of the primary stock image; not a separate camera angle."
+  },
+  {
+    "file": "public/images/products/p07.webp",
+    "source": "https://www.pexels.com/photo/7005449/",
+    "download": "https://images.pexels.com/photos/7005449/pexels-photo-7005449.jpeg?w=1200",
+    "author": "Max Vakhtbovych",
+    "subject": "Contemporary dining table and chairs",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p07",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p07-alt.webp",
+    "source": "https://www.pexels.com/photo/7005449/",
+    "download": "https://images.pexels.com/photos/7005449/pexels-photo-7005449.jpeg?w=1200",
+    "author": "Max Vakhtbovych",
+    "subject": "Contemporary dining table and chairs",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1000,
+      1250
+    ],
+    "placement": "p07 gallery alternate",
+    "temporary": true,
+    "note": "Wider framing of the primary stock image; not a separate camera angle."
+  },
+  {
+    "file": "public/images/products/p08.webp",
+    "source": "https://www.pexels.com/photo/27103680/",
+    "download": "https://images.pexels.com/photos/27103680/pexels-photo-27103680.jpeg?w=1200",
+    "author": "Pexels contributor (see source credit)",
+    "subject": "Wooden coffee table with beige sofa",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p08",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p08-alt.webp",
+    "source": "https://www.pexels.com/photo/27103680/",
+    "download": "https://images.pexels.com/photos/27103680/pexels-photo-27103680.jpeg?w=1200",
+    "author": "Pexels contributor (see source credit)",
+    "subject": "Wooden coffee table with beige sofa",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1000,
+      1250
+    ],
+    "placement": "p08 gallery alternate",
+    "temporary": true,
+    "note": "Wider framing of the primary stock image; not a separate camera angle."
+  },
+  {
+    "file": "public/images/products/p09.webp",
+    "source": "https://www.pexels.com/photo/11112732/",
+    "download": "https://images.pexels.com/photos/11112732/pexels-photo-11112732.jpeg?w=1200",
+    "author": "Ksenia Chernaya",
+    "subject": "Wooden dining chair with upholstered seat",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p09",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p10.webp",
+    "source": "https://www.pexels.com/photo/8135270/",
+    "download": "https://images.pexels.com/photos/8135270/pexels-photo-8135270.jpeg?w=1200",
+    "author": "Max Vakhtbovych",
+    "subject": "Wooden console table",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p10",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p11.webp",
+    "source": "https://www.pexels.com/photo/5598305/",
+    "download": "https://images.pexels.com/photos/5598305/pexels-photo-5598305.jpeg?w=1200",
+    "author": "Anna Tarazevich",
+    "subject": "Wooden side table with lamp",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p11",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p12.webp",
+    "source": "https://www.pexels.com/photo/346733/",
+    "download": "https://images.pexels.com/photos/346733/pexels-photo-346733.jpeg?w=1200",
+    "author": "Porapak Apichodilok",
+    "subject": "Wooden bar stool in warm natural light",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p12",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p13.webp",
+    "source": "https://www.pexels.com/photo/13806238/",
+    "download": "https://images.pexels.com/photos/13806238/pexels-photo-13806238.jpeg?w=1200",
+    "author": "Nicholas Derio Palacios",
+    "subject": "Tall floor lamp in softly lit corner",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p13",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p14.webp",
+    "source": "https://www.pexels.com/photo/2416877/",
+    "download": "https://images.pexels.com/photos/2416877/pexels-photo-2416877.jpeg?w=1200",
+    "author": "Tavarruk",
+    "subject": "Hanging pendant light",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p14",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p15.webp",
+    "source": "https://www.pexels.com/photo/26988002/",
+    "download": "https://images.pexels.com/photos/26988002/pexels-photo-26988002.jpeg?w=2400",
+    "author": "Wilcle Nunes",
+    "subject": "White dome table lamp on a natural wood surface",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p15",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p16.webp",
+    "source": "https://www.pexels.com/photo/37311125/",
+    "download": "https://images.pexels.com/photos/37311125/pexels-photo-37311125.jpeg?w=1200",
+    "author": "Jan van der Wolf",
+    "subject": "Minimal wall light and its shadow",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p16",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p17.webp",
+    "source": "https://www.pexels.com/photo/15258325/",
+    "download": "https://images.pexels.com/photos/15258325/pexels-photo-15258325.jpeg?w=1200",
+    "author": "Andrea De Santis",
+    "subject": "Glowing glass pendant light",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p17",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p18.webp",
+    "source": "https://www.pexels.com/photo/8092317/",
+    "download": "https://images.pexels.com/photos/8092317/pexels-photo-8092317.jpeg?w=1200",
+    "author": "Kaboompics",
+    "subject": "White adjustable desk lamp and plants",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p18",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p19.webp",
+    "source": "https://www.pexels.com/photo/8251758/",
+    "download": "https://images.pexels.com/photos/8251758/pexels-photo-8251758.jpeg?w=1200",
+    "author": "PNW Production",
+    "subject": "Matte ceramic vase on timber shelf",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p19",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p20.webp",
+    "source": "https://www.pexels.com/photo/5598306/",
+    "download": "https://images.pexels.com/photos/5598306/pexels-photo-5598306.jpeg?w=1200",
+    "author": "Anna Tarazevich",
+    "subject": "Round mirror and natural home accessories",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p20",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p21.webp",
+    "source": "https://www.pexels.com/photo/18738893/",
+    "download": "https://images.pexels.com/photos/18738893/pexels-photo-18738893.jpeg?w=2400",
+    "author": "Alejandra Montenegro",
+    "subject": "Plain woven cushion on a contemporary sofa",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p21",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p22.webp",
+    "source": "https://www.pexels.com/photo/3575850/",
+    "download": "https://images.pexels.com/photos/3575850/pexels-photo-3575850.jpeg?w=1200",
+    "author": "Magda Ehlers",
+    "subject": "Close-up detail of grey woven rug",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p22",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p23.webp",
+    "source": "https://www.pexels.com/photo/6474375/",
+    "download": "https://images.pexels.com/photos/6474375/pexels-photo-6474375.jpeg?w=1200",
+    "author": "Eva Bronzini",
+    "subject": "Dark ceramic bowl on textured surface",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p23",
+    "temporary": true
+  },
+  {
+    "file": "public/images/products/p24.webp",
+    "source": "https://www.pexels.com/photo/8356902/",
+    "download": "https://images.pexels.com/photos/8356902/pexels-photo-8356902.jpeg?w=1200",
+    "author": "Marina M",
+    "subject": "Ceramic and natural sculptural still life",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      800,
+      1000
+    ],
+    "placement": "p24",
+    "temporary": true
+  },
+  {
+    "file": "public/images/contemporary.webp",
+    "source": "https://www.pexels.com/photo/26988002/",
+    "download": "https://images.pexels.com/photos/26988002/pexels-photo-26988002.jpeg?w=2400",
+    "author": "Wilcle Nunes",
+    "subject": "Neutral modular sofa and sculptural table lamp against natural wood",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "dimensions": [
+      1600,
+      1200
+    ],
+    "placement": "contemporary",
+    "temporary": false
+  }
+]

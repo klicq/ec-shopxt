@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env*
+!.env.example
+qa/*.log
+qa/lighthouse-profile/
+qa/ad-chrome-*/
+
+# Local tools, build outputs and credentials
+.wrangler/
+.dev.vars*
+.taste-skill/
+qa/
+review/
+.audit/
+.verify.mjs
+dist/

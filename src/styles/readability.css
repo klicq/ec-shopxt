@@ -1,0 +1,392 @@
+/* Readable commerce labels and editorial paragraphs, at every width. */
+/* A normal-flow header keeps editorial text unobscured while scrolling. */
+.site-header {
+  position: relative;
+}
+@keyframes editorial-enter {
+  from {
+    opacity: 0.65;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.editorial-enter {
+  animation: editorial-enter 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .editorial-enter {
+    animation: none;
+  }
+}
+.look-composition .look-list button .look-object {
+  margin-left: 0;
+  white-space: normal;
+  color: var(--text);
+}
+.look-composition {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.look-composition .look-image {
+  aspect-ratio: 2/3;
+  max-height: 720px;
+}
+.look-composition .look-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.look-composition .look-list button {
+  justify-content: flex-start;
+  gap: 24px;
+  padding: 20px 0;
+}
+.look-list img {
+  width: 110px;
+  height: 138px;
+  object-fit: cover;
+}
+.look-object {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.look-object strong {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+.look-object small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.look-object span {
+  margin-left: 0 !important;
+  font-size: 13px;
+}
+.look-list button > svg {
+  margin-left: auto;
+}
+.hotspot-0 {
+  left: 76%;
+  top: 57%;
+}
+.hotspot-1 {
+  left: 40%;
+  top: 84%;
+}
+.hotspot-2 {
+  left: 25%;
+  top: 18%;
+}
+@media (max-width: 1023px) {
+  .look-composition {
+    gap: 40px;
+  }
+  .look-list img {
+    width: 80px;
+    height: 100px;
+  }
+  .look-object strong {
+    font-size: 24px;
+  }
+  .look-composition .look-list button {
+    gap: 16px;
+  }
+}
+@media (max-width: 767px) {
+  .look-composition {
+    display: block;
+  }
+  .look-composition .look-image {
+    max-height: none;
+    aspect-ratio: 2/3;
+  }
+  .look-composition .look-list {
+    margin-top: 16px;
+    gap: 0;
+  }
+  .look-composition .look-list button {
+    padding: 18px 0;
+    gap: 20px;
+  }
+  .look-list img {
+    width: 80px;
+    height: 100px;
+  }
+  .hotspot-0 {
+    left: 76%;
+    top: 57%;
+  }
+  .hotspot-1 {
+    left: 40%;
+    top: 84%;
+  }
+  .hotspot-2 {
+    left: 25%;
+    top: 18%;
+  }
+}
+.nav-expand {
+  width: 28px;
+  height: 40px;
+}
+.hero-description {
+  font-size: 15px;
+  max-width: 350px;
+  line-height: 1.85;
+}
+.hero .button,
+.hero .text-link {
+  font-size: 13px;
+}
+.editorial-intro p,
+.collection-story > p:not(.eyebrow),
+.studio-copy > p:not(.eyebrow),
+.article-grid article > p,
+.newsletter p,
+.product-description,
+.collection-index p,
+.designer-grid p,
+.contact-copy > .lead {
+  font-size: 15px;
+}
+.product-caption h3 {
+  font-size: 14px;
+}
+.product-caption .price {
+  font-size: 13px;
+}
+.product-caption {
+  grid-template-columns: 1fr;
+}
+.product-designer {
+  font-size: 12px;
+}
+.product-grid {
+  row-gap: 36px;
+}
+.look-list button {
+  font-size: 13px;
+}
+.filter-sidebar .field,
+.filter-sidebar legend,
+.checkbox {
+  font-size: 13px;
+}
+.filter-sidebar select {
+  font-size: 14px;
+}
+.footer-brand > p:not(.footer-tagline) {
+  font-size: 13px;
+}
+.footer-top > div:not(.footer-brand) > a,
+.footer-top > div > button {
+  font-size: 12px;
+  min-height: 28px;
+}
+.button {
+  font-size: 14px;
+}
+.quick-button {
+  font-size: 12px;
+}
+.new-label {
+  font-size: 10px;
+}
+.counter {
+  font-size: 10px;
+}
+.wish-button {
+  width: 40px;
+  height: 40px;
+}
+.quick-button {
+  min-height: 40px;
+}
+.language button {
+  min-width: 30px;
+}
+.desktop-nav {
+  gap: 20px;
+  font-size: 12px;
+}
+.header-inner {
+  gap: 24px;
+}
+.header-actions {
+  gap: 4px;
+}
+@media (max-width: 1279px) {
+  .desktop-nav {
+    gap: 10px;
+    font-size: 12px;
+  }
+  .header-inner {
+    gap: 16px;
+  }
+  .wordmark {
+    font-size: 30px;
+  }
+  .desktop-language {
+    margin-inline: 0;
+  }
+  .header-actions {
+    gap: 0;
+  }
+}
+@media (max-width: 767px) {
+  .hero h1 {
+    font-size: 76px;
+  }
+  .hero-description {
+    font-size: 14px;
+    max-width: 300px;
+  }
+  .hero .eyebrow {
+    font-size: 11px;
+  }
+  .hero .button {
+    font-size: 13px;
+  }
+  .hero .text-link {
+    font-size: 12px;
+  }
+  .product-caption h3 {
+    font-size: 13px;
+  }
+  .product-caption .price {
+    font-size: 12px;
+  }
+  .product-designer {
+    font-size: 11px;
+  }
+  .new-label {
+    font-size: 9px;
+    top: 14px;
+  }
+  .wish-button {
+    width: 36px;
+    height: 36px;
+  }
+  .quick-button {
+    min-height: 36px;
+    width: 36px;
+    height: 36px;
+    background: var(--background);
+  }
+  .section-heading p {
+    font-size: 14px;
+  }
+  .article-grid article > p {
+    font-size: 14px;
+  }
+  .article-meta {
+    font-size: 12px;
+  }
+  .newsletter form p {
+    font-size: 12px;
+  }
+  .footer-bottom {
+    font-size: 12px;
+  }
+  .footer-top > div:not(.footer-brand) > a {
+    min-height: 32px;
+  }
+  .category-grid h3 {
+    font-size: 23px;
+  }
+  .collection-story > p:not(.eyebrow),
+  .studio-copy > p:not(.eyebrow),
+  .editorial-intro p {
+    font-size: 15px;
+  }
+  .hero-content {
+    padding-block: 36px;
+  }
+  .look-list button {
+    font-size: 12px;
+  }
+  .gallery > p,
+  .purchase-disclosure {
+    font-size: 12px;
+  }
+  .sort-control select {
+    font-size: 12px;
+    max-width: 155px;
+  }
+  .catalogue-toolbar {
+    column-gap: 6px;
+  }
+  .catalogue-toolbar > p {
+    font-size: 12px;
+  }
+  .mobile-filter {
+    font-size: 12px;
+  }
+  .checkbox {
+    font-size: 13px;
+  }
+  .toast {
+    font-size: 12px;
+  }
+  .hero {
+    min-height: 620px;
+  }
+  .basket-item .small {
+    font-size: 12px;
+  }
+  .line-total,
+  .basket-item .line-total {
+    font-size: 12px;
+  }
+}
+@media (max-width: 389px) {
+  .hero h1 {
+    font-size: 70px;
+  }
+  .catalogue-toolbar > p {
+    width: 100%;
+    margin-bottom: 4px;
+  }
+  .mobile-filter {
+    margin-left: 0;
+  }
+  .sort-control {
+    margin-left: auto;
+  }
+  .product-caption h3 {
+    font-size: 12px;
+  }
+  .new-label {
+    font-size: 8px;
+  }
+  .category-grid h3 {
+    font-size: 21px;
+  }
+}
+
+/* Match ExtraCompass's globe, language code and checked, native-language list. */
+.xt-language { display:flex; flex:none; align-items:center; color:inherit; }
+.xt-language button.xt-trigger { display:inline-flex; align-items:center; justify-content:center; gap:5px; background:none; border:0; padding:0 4px; color:inherit; cursor:pointer; font:600 13px/1.2 system-ui,sans-serif; min-height:44px; width:auto; }
+.xt-language:has(:popover-open) .xt-chevron { transform:rotate(180deg); }
+.xt-language .xt-options { position:fixed; inset:auto; margin:0; box-sizing:border-box; width:200px; overflow-y:auto; overscroll-behavior:contain; background:#faf9f5; color:#202625; padding:7px; border-radius:14px; box-shadow:0 14px 38px #1017192b; border:1px solid #1717101a; }
+.xt-language .xt-options button[lang] { display:flex; justify-content:space-between; align-items:center; width:100%; padding:8px 12px; border-radius:9px; min-height:44px; border:0; font:500 15px/1.3 system-ui,sans-serif; letter-spacing:normal; text-transform:none; background:transparent; color:inherit; cursor:pointer; }
+.xt-language .xt-options button[lang]:is(:hover,:focus-visible) {background:#17171010}
+.xt-language .xt-options button[aria-checked=true] {background:#202625; color:white}
+.xt-options button span {color:#ff945e}
+@media (max-width:600px) {
+ .xt-trigger svg:first-child {display:none}
+ .xt-language button.xt-trigger {min-width:44px;gap:2px;font-size:12px}
+}
+
+.header-actions .desktop-language {display:flex}
+.header-inner .wordmark, .footer-brand .wordmark {text-transform:none}
+@media(max-width:480px){.header-inner>.wordmark{font-size:26px}}
